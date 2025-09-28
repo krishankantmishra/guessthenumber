@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess the Number Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-purple-700">
+ <div class="flex justify-center item-center max-h-screen p-8">
+  <div class="max-w-md w-full mt-6">
+    <h1 class="text-white text-2xl text-wrap font-bold text-center">Guess The Number </h1>
+    <div class="p-8 bg-purple-500 rounded-lg ">
+      <p class="text-white text-xl text-wrap font-bold">I'm imagning a number could you find it? In between 1 to 100</p>
+      <input type="number" placeholder="Enter the guess" class="rounded-lg bg-purple-200 p-4 mt-6 w-full text-pruple-900 outline-none" id="guessInput" onkeydown="keyReading(event)">
+      <button class="p-4 bg-green-500 w-full rounded-lg mt-4 text-white font-bold hover:bg-green-400" onclick="userInput()">Submit</button>
+      <p class="text-white text-xl text-wrap font-bold mt-6">Number of attempts: <span id="attempts">0</span></p>
+       <div class="mt-6 bg-purple-400 rounded-lg p-4 ">
+        <span class="text-white text-xl text-wrap font-bold">Hint:-</span>
+        <span class="text-white text-xl text-wrap font-bold mr-2" id="message"></span>    
+       </div>   
+        <p class="text-white text-xl text-wrap font-bold mt-6">Attempts left: <span id="attemptLeft"></span></p>
+      <button class="p-4 bg-red-500 w-full rounded-lg mt-4 text-white font-bold hover:bg-red-400" onclick="cancelButton()">Restart Game</button>
+    </div>
+  </div>
+ </div>    
+  <script src="script.js"></script>
+</body>
+</html>
